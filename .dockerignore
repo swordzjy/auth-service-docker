@@ -1,0 +1,52 @@
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 开发文件
+.git
+.gitignore
+README.md
+*.md
+!database_schema.sql
+!aifeisu.sql
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# 测试
+coverage
+.nyc_output
+
+# 日志
+logs/*.log
+logs/*.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
+# 脚本（在容器内不需要）
+scripts/
+
+# 文档
+docs/
+
+# 其他不需要的文件
+test-web-client.html
+auto-tesing/
+crossplatform/
+macos-client/

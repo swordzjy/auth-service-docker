@@ -1,0 +1,24 @@
+# 开发环境 Dockerfile
+# 支持热重载，适合本地开发
+
+FROM node:18-alpine
+
+WORKDIR /app
+
+# 安装开发工具
+RUN apk add --no-cache git
+
+# 复制依赖文件
+COPY package*.json ./
+
+# 安装所有依赖（包括 devDependencies）
+RUN npm install
+
+# 复制源代码
+COPY . .
+
+# 暴露端口
+EXPOSE 5000
+
+# 开发模式启动（支持热重载）
+CMD ["npm", "run", "dev"]
